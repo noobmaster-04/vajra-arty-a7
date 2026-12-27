@@ -8,9 +8,16 @@ Run a 50 MHz SHAKTI C-Class RV64 processor on the Digilent Arty A7-100T. The def
 
 ## System architecture
 
+[Architectural changes and implementation analysis](docs/VAJRA-Architecture.pdf)
+
+
 ![VAJRA system console with the RV64 core, debug interface, AXI4 memory path and AXI4-Lite peripherals](docs/architecture.png)
 
 The CPU and debug module share the AXI4 fabric. DDR3 traffic passes through the clock converter to the MIG controller. A separate bridge connects the core to boot RAM and the peripheral registers. Ethernet is shown for completeness and was excluded from the board tests.
+
+## Hardware releases
+
+Download prebuilt FPGA bitstreams, firmware, implementation reports and SHA-256 checksums from [GitHub Releases](https://github.com/noobmaster-04/vajra-arty-a7/releases).
 
 ## Choose a profile
 
@@ -108,4 +115,4 @@ Changes under `soc/` do not automatically update `fpga/rtl/`. For source regener
 
 ## Credits and licensing
 
-This board port builds on IIT Madras’s [SHAKTI sp2020](https://gitlab.com/shaktiproject/sp2020) at commit `b01a32f7dd18c2e3511776baa0521fb7078e9f2b`. The preserved board inputs are in commit `0eb364f`. See [COPYING](COPYING) for GNU GPL v3 and the individual source headers for component-specific notices.
+This board port builds on IIT Madras’s [SHAKTI sp2020](https://gitlab.com/shaktiproject/sp2020) at commit `b01a32f7dd18c2e3511776baa0521fb7078e9f2b`. The architecture comparison uses the published snapshot at commit `2405e32`. See [COPYING](COPYING) for GNU GPL v3 and the individual source headers for component-specific notices.
