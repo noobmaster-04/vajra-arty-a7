@@ -4,7 +4,13 @@
 
 Run a 50 MHz SHAKTI C-Class RV64 processor on the Digilent Arty A7-100T. The default image boots from 8 KiB of FPGA block RAM and opens an interactive diagnostic console over the board’s USB connection. You can check the timer, temperature sensor and pushbutton without external hardware.
 
-[Installation and verification manual](docs/VAJRA-Manual.pdf) · [Build manifest](manifest.json) · [Board files](fpga/arty-a7-100t) · [Diagnostic firmware](firmware)
+[GitHub repository](https://github.com/noobmaster-04/vajra-arty-a7) · [Installation and verification manual](docs/VAJRA-Manual.pdf) · [Build manifest](manifest.json) · [Board files](fpga/arty-a7-100t) · [Diagnostic firmware](firmware)
+
+## System architecture
+
+![VAJRA system console with the RV64 core, debug interface, AXI4 memory path and AXI4-Lite peripherals](docs/architecture.png)
+
+The CPU and debug module share the AXI4 fabric. DDR3 traffic passes through the clock converter to the MIG controller. A separate bridge connects the core to boot RAM and the peripheral registers. Ethernet is shown for completeness and was excluded from the board tests.
 
 ## Choose a profile
 
