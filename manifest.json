@@ -1,0 +1,113 @@
+{
+  "upstream": "https://gitlab.com/shaktiproject/sp2020.git",
+  "base_commit": "b01a32f7dd18c2e3511776baa0521fb7078e9f2b",
+  "snapshot": "working trees and existing generated RTL",
+  "target": "xc7a100tcsg324-1",
+  "tool": "Vivado 2026.1",
+  "profiles": [
+    {
+      "profile": "system_console",
+      "group": "profiles",
+      "bitstream_sha256": "7a473e8e7529940d67840e0130ec17156e8482ff35adfbcf9c5ddea45053d07a",
+      "firmware_sha256": "ca9155577b609afb108bb80148db6a82022d88661df36820c1d344488d8376dd",
+      "elf_sha256": "00e85c719965fe1c9ff75d52cb3dcae100062f7a5d91296fa1ed75d18a353b89",
+      "wns_ns": 1.274,
+      "whs_ns": 0.015,
+      "timing_met": true
+    },
+    {
+      "profile": "i2c_loopback",
+      "group": "profiles",
+      "bitstream_sha256": "26c6eace7959bbcc8f6315592d62d141176b74ed9d563c9775e988b3523478ed",
+      "firmware_sha256": "033c4b077f6af7c8b50c9f5444330b366c814e285d36d35ec69d8b21bec5d740",
+      "elf_sha256": "c42422202f796fdb0dd2cc6534e530e5deae1e01b36d4ab0c9772e0720f9b928",
+      "wns_ns": 0.622,
+      "whs_ns": 0.011,
+      "timing_met": true
+    },
+    {
+      "profile": "spi_loopback",
+      "group": "profiles",
+      "bitstream_sha256": "7bdb1e6de0483c0a60660311a3d38770143673b60bda1a4c356ac65b03c175b2",
+      "firmware_sha256": "6e0066c7bdf32183c4da901cd45e050bf238f6490a1d0d738a9fccc9f01608d5",
+      "elf_sha256": "6910c404b1050b349b00d439d16d6a39b373f2884afab27514c7dd88c9b70dfd",
+      "wns_ns": 1.097,
+      "whs_ns": 0.028,
+      "timing_met": true
+    },
+    {
+      "profile": "uart_boot",
+      "group": "diagnostics",
+      "bitstream_sha256": "4d82e2729ed603701a2f241bea31ad6697fb8aa2efc97d8c386a8058f711c09c",
+      "firmware_sha256": "3f8bb22741692b4f4917d3c32a903e13d04b22947fddbd6bf2ba8a76cec92cea",
+      "elf_sha256": "5611dd250666a0cc9bea98305959f8185b44d6253815e77bfe2c8afc288e6baa",
+      "wns_ns": 0.473,
+      "whs_ns": 0.014,
+      "timing_met": true
+    },
+    {
+      "profile": "gpio_output",
+      "group": "diagnostics",
+      "bitstream_sha256": "48f2ba16d2d775c02adb26aa29b20794bf48dd093ed694ef62de9dcc9ff87fab",
+      "firmware_sha256": "acdd95b0746d4a85f481c9d40b359b768e3a3db25f171c6aba5593db3578caf1",
+      "elf_sha256": "95a6a5fc924795e6cbd5b2446553c3fb1684e21c2aade83c8d4c94c12219459d",
+      "wns_ns": 0.473,
+      "whs_ns": 0.014,
+      "timing_met": true
+    },
+    {
+      "profile": "uart_receive",
+      "group": "diagnostics",
+      "bitstream_sha256": "06d195b5cb983a7cbd00ee4c188dbfe45b5ed15b0fbfe1e0242dcdbbdf44b739",
+      "firmware_sha256": "cd3569bd3c4dc5cfd122089bce8103d3b02b801d36bf70d31e7d53496f042548",
+      "elf_sha256": "dbbf5bd2d441aeda5bdbce442c4edf3ee0c75998b50b340bb46de735df9f8bb4",
+      "wns_ns": 0.473,
+      "whs_ns": 0.014,
+      "timing_met": true
+    },
+    {
+      "profile": "clint_timer",
+      "group": "diagnostics",
+      "bitstream_sha256": "a42a68c8c19efb9555d79e5112167d6fa35b298304d5e27635a1047ad989b65c",
+      "firmware_sha256": "d9026753139d77edbda944e4bc5e74b4f4527772311b91670f40d3d9dda7eb1b",
+      "elf_sha256": "b48211e78e0ea007ae669e46ca854aff643a67e85e068be519a12dc2aac71022",
+      "wns_ns": 0.473,
+      "whs_ns": 0.014,
+      "timing_met": true
+    },
+    {
+      "profile": "pwm_registers",
+      "group": "diagnostics",
+      "bitstream_sha256": "8f8af268e05a51652e821fac974781fa0ca2911b6b926cd8eca9797fb15e9cc5",
+      "firmware_sha256": "774710aea19ddbb885757e0e0370095225bd3cfe730667fd9a219a3eccb9b8e7",
+      "elf_sha256": "542f00ee4a57ca2c8d1120a22c55ef7012be59984c464a1bd8d520489b42ee10",
+      "wns_ns": 0.473,
+      "whs_ns": 0.014,
+      "timing_met": true
+    },
+    {
+      "profile": "pwm_loopback",
+      "group": "diagnostics",
+      "bitstream_sha256": "8456f45ba0253c14fbb73e266130dbc1f380e74f860484657e0a054b1aae6296",
+      "firmware_sha256": "92b542ee1f93bf6f3ac181b01754d4998bdfacc8c914f6f8b1b399cf970a95a3",
+      "elf_sha256": "5635a2f5df4944e4c742e9281d64afdf5a67f5182e311e0abb89af4356124f51",
+      "wns_ns": 0.473,
+      "whs_ns": 0.014,
+      "timing_met": true
+    }
+  ],
+  "cdc": {
+    "scope": "three main routed designs",
+    "CDC-1": 1127,
+    "CDC-11": 4,
+    "status": "review required"
+  },
+  "hardware_breakpoint_triggers": 0,
+  "images_are_separate": true,
+  "i2c_loopback": {
+    "update_from": "base_boot.mem",
+    "gpio_read_alias": "0x40188",
+    "reset_after_nack": true
+  },
+  "board_retest_performed": false
+}

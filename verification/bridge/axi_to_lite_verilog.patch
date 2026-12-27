@@ -1,0 +1,15 @@
+--- a/build/hw/verilog/mkSoc.v
++++ b/build/hw/verilog/mkSoc.v
+@@ -13853,10 +13853,10 @@
+   assign x__h90132 = bridge_7_axil_xactor_f_rd_data_D_OUT[7:0] & y__h90134 ;
+   assign x__h91916 = bridge_7_rg_child_rd_res_count + 8'd4 ;
+   assign x__h92335 = bridge_7_axi_xactor_f_wr_data_D_OUT[76:13] >> x__h92358 ;
+-  assign x__h92358 = { bridge_7_axi_xactor_f_wr_addr_D_OUT[22:20], 3'b0 } ;
++  assign x__h92358 = { {bridge_7_axi_xactor_f_wr_addr_D_OUT[22], 2'b00}, 3'b0 } ;
+   assign x__h92381 =
+ 	     bridge_7_axi_xactor_f_wr_data_D_OUT[12:5] >>
+-	     bridge_7_axi_xactor_f_wr_addr_D_OUT[22:20] ;
++	     {bridge_7_axi_xactor_f_wr_addr_D_OUT[22], 2'b00} ;
+   assign x__h92654 = bridge_7_axi_xactor_f_wr_addr_D_OUT[16:9] + 8'd1 ;
+   assign x__h93078 = bridge_7_rg_child_wr_req_count + 8'd4 ;
+   assign x__h93224 =
